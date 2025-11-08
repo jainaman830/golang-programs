@@ -1,2 +1,2 @@
 # golang_excercise
-Golang interview questions and solutions
+Software Dev interview questions and solutions
